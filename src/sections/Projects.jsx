@@ -62,7 +62,7 @@ const projects = [
         solution: 'Developed a feature-rich PHP web application with a MySQL database. Implemented an instant grading system that provides immediate performance analytics, allowing users to track their progress and identify areas for improvement across various educational topics.',
         tags: ['PHP', 'CSS', 'HTML', 'MySQL'],
         link: '#',
-        github: '#',
+        github: 'https://github.com/tharuminifernando/PHP_Hela_Quiz',
     },
     {
         id: 6,
@@ -86,7 +86,7 @@ const projects = [
         solution: 'Engineered with React 18, Vite, and Framer Motion for high-fidelity animations. Implemented a custom Project Detail Modal system and glassmorphism UI components. The project follows best practices in responsive design and is optimized for both visual appeal and lightning-fast performance.',
         tags: ['React', 'Framer Motion', 'Tailwind CSS', 'Vite', 'Lucide'],
         link: '#',
-        github: '#',
+        github: 'https://github.com/tharuminifernando/Personal_Portfolio',
     },
 ];
 

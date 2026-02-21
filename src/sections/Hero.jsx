@@ -80,7 +80,7 @@ const Hero = () => {
                                     rel="noopener noreferrer"
                                 >
                                     <img
-                                        src="src/assets/banarasi3.jpg"
+                                        src="src/assets/Profile_Photo.png"
                                         alt="Professional QA Specialist"
                                         className="w-full h-full object-cover grayscale group-hover:grayscale-0 group-hover:scale-110 transition-all duration-700"
                                     />
